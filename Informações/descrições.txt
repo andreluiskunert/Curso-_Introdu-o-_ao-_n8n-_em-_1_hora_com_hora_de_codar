@@ -1,0 +1,40 @@
+Descrição
+
+Se você quer entrar no universo da automação e da inteligência artificial de maneira prática, rápida e eficiente, este curso é para você! Em apenas 1 hora, você vai aprender os principais conceitos, recursos e técnicas essenciais para começar a criar automações poderosas com o n8n, mesmo que nunca tenha usado a ferramenta antes.
+
+
+Aprenda a Instalar e Configurar o n8n do Zero
+
+Descubra, passo a passo, como instalar o n8n no seu computador ou servidor, realizar as primeiras configurações e preparar o ambiente ideal para começar a criar seus fluxos de automação.
+
+
+Entenda a Interface e Principais Funcionalidades
+
+Conheça todos os detalhes da interface do n8n, entenda para que serve cada painel, como navegar pelo editor de workflows e aproveitar ao máximo as funcionalidades que tornam o n8n uma das ferramentas de automação mais completas do mercado.
+
+
+Crie Seus Primeiros Workflows na Prática
+
+Na parte prática, você vai construir seus primeiros workflows, aprendendo como conectar diferentes serviços e automatizar tarefas do dia a dia. Descubra como usar os principais nodes (nós), disparar ações automáticas e integrar ferramentas populares, como e-mail, Google Sheets, APIs e muito mais.
+
+
+Introdução aos Agentes de IA no n8n
+
+Dê o primeiro passo no mundo dos agentes inteligentes! Veja como é simples começar a utilizar agentes de IA dentro do n8n para criar automações ainda mais poderosas e inteligentes, trazendo inteligência para os seus fluxos mesmo como iniciante.
+
+
+Conteúdo Direto ao Ponto para Quem Tem Pressa
+
+Este curso foi desenhado para quem quer aprender rápido e aplicar imediatamente. Nada de enrolação: é direto ao ponto, com exemplos claros e uma didática fácil de acompanhar, ideal para profissionais, empreendedores, estudantes ou entusiastas que desejam dar o primeiro passo no universo da automação.
+
+
+Ao Final do Curso, Você Vai Ser Capaz de:
+
+    Instalar e configurar o n8n
+    Navegar pela interface e entender os principais recursos
+    Criar e rodar workflows automatizados
+    Integrar serviços e ferramentas sem saber programar
+    Iniciar o uso de agentes de IA para automações inteligentes
+
+
+Garanta seu acesso agora e transforme a forma como você trabalha com automação e inteligência artificial em apenas 1 hora!
