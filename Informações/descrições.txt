@@ -46,3 +46,4 @@ pesquisador036@gmail.com
 	22:44 (há 1 minuto)
 Ola Infelizmente seu sálario e incompativel com o orçamento de empresa....muito obrigado por candidatar --- This email was sent automatically with n8n https://
 https://alktecnologiaweb.app.n8n.cloud/workflow/hvEQY14GUFIHCyU8
+/// Aula 4 - Nó para Enviar E-mail https://alktecnologiaweb.app.n8n.cloud/workflow/hvEQY14GUFIHCyU8
